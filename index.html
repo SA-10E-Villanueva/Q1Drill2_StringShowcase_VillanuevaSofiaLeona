@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Profile Generator!</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <style>
+      body {
+            background-image: url('https://img.freepik.com/free-vector/purple-watercolour-background-corners_78370-1873.jpg?semt=ais_hybrid&w=740&q=80');
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        font-family: Arial, sans-serif;
+        padding: 20px;
+      }
+      input, button {
+        margin-top: 10px;
+        padding: 7px;
+        display: block;
+      }
+      #genprofile {
+        margin-top: 20px;
+        white-space: pre-wrap;
+        background: #e0c030;
+        padding: 15px;
+        border-radius: 5px;
+      }
+    </style>
+  </head>
+  <body>
+
+    <h1>ꉂ(˵˃ ᗜ ˂˵) Your Profile!</h1>
+
+    <label for="Name">Full Name:</label>
+    <input id="Fulname" type="text" />
+
+    <label for="Age">Age:</label>
+    <input id="Age" type="number" />
+
+    <label for="SchoolorUni">School/University:</label>
+    <input id="School_Uni" type="text" />
+
+    <button id="submit-btn">Generate Message</button>
+
+    <div id="genprofile"></div>
+
+    <py-config>
+      [[fetch]]
+      files = ["main.py"]
+    </py-config>
+
+    <script type="py" src="./main.py"></script>
+
+  </body>
+</html>
